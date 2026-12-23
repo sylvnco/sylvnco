@@ -1,22 +1,20 @@
 ### Sylvain Coulomb
-**Senior full-stack engineer. Remote & async.**
 
-A senior you don't have to manage: 10 years building and running products, clear communication, no status meetings.
+Senior product engineer. I take products built with AI to production, especially the ones that generate images and video.
 
-#### What I take care of
-- **Product features**, front to back: React, Next.js, Node, TypeScript
-- **Architecture decisions**: structuring the codebase so it scales and stays maintainable
-- **Deployment & infrastructure**: CI/CD, cloud infrastructure and monitoring, to speed up development and releases
-- **AI features**: integrating LLM-based features into existing products, pragmatically
+10+ years building and running web products. Remote and async: clear written updates, no status meetings.
 
-#### How we can work together
-- **Part-time contract**: 15–25 h/week, I work within your team or take the lead on a part of the product
-- **Fixed-scope project**: I own it end to end, from technical choices to deployment
-- **Technical audit + refactor**: a clear plan on architecture, code quality and infrastructure, and I can execute it
+#### What I do
+- **Launch sites** for SaaS and AI products: fast, clear, built to convert.
+- **Takeovers**: your product was built with Lovable, Bolt, Cursor, or by a contractor who left. I audit it, fix what breaks and get it ready for real users.
+- **Products & MVPs**: SaaS and custom tools, end to end, from the interface to the API, including image and video generation pipelines with quality checks and cost tracking.
 
-Previously worked with Betclic, Mobula Labs, Riverflow, Fantium, Zoop and Altitude.
-Based in France, overlapping with US East Coast mornings.
+#### Recent open-source work
+- [Vitrine](https://github.com/sylvnco/vitrine): phone photo in, shop-ready visual out, with a label check on every image and clip.
+- [Sosie](https://github.com/sylvnco/sosie): an AI twin for short-form video, with frame-by-frame likeness checks.
 
-**Stack:** TypeScript · React · Next.js · Node.js · NestJS · PostgreSQL · Docker · Terraform · AWS · AI / LLM integrations
+Previously worked with Zoop (live voting for Eurovision Asia 2026), Altitude, Betclic, Mobula Labs, Riverflow and Fantium. Based in France, overlapping with US East Coast mornings.
 
-🔗 [sylvn.co](https://www.sylvn.co) · [Book a 20-min call](https://calendly.com/sylvnco/prospect)
+**Stack:** TypeScript · React · Next.js · Node.js · NestJS · PostgreSQL · Docker · Terraform · AWS · LLM integrations · image & video models (fal.ai)
+
+ [sylvn.co](https://www.sylvn.co) · [Book a 20-min call](<ton lien Calendly>)
